@@ -77,7 +77,7 @@ class _CashToAtmScreenState extends State<CashToAtmScreen> {
               icon: Icons.local_atm,
               color: AppColors.teal,
               title: 'Cash to ATM',
-              subtitle: 'Withdraw cash at any ABA ATM without a card',
+              subtitle: 'Withdraw cash at any partner ATM without a card',
             ),
             const SizedBox(height: 20),
             AccountPicker(

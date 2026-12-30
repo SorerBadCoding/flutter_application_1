@@ -225,23 +225,8 @@ class _CardVisual extends StatelessWidget {
               children: [
                 Row(
                   children: [
-                    const Text.rich(
-                      TextSpan(
-                        children: [
-                          TextSpan(text: 'ABA'),
-                          TextSpan(
-                            text: "'",
-                            style: TextStyle(color: AppColors.red),
-                          ),
-                        ],
-                      ),
-                      style: TextStyle(
-                        color: Colors.white,
-                        fontSize: 22,
-                        fontWeight: FontWeight.w900,
-                        letterSpacing: 3,
-                      ),
-                    ),
+                    // The app's own bank symbol (not a real bank's logo).
+                    const Icon(Icons.account_balance, color: Colors.white, size: 26),
                     const Spacer(),
                     Text(
                       card.network,

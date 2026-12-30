@@ -45,7 +45,7 @@ class _ScanScreenState extends State<ScanScreen>
       backgroundColor: Colors.black,
       appBar: AppBar(
         backgroundColor: Colors.black,
-        title: Text(context.tr('ABA Scan')),
+        title: Text(context.tr('Scan QR')),
       ),
       body: SafeArea(
         child: Padding(
@@ -92,7 +92,7 @@ class _ScanScreenState extends State<ScanScreen>
               ),
               const SizedBox(height: 28),
               Text(
-                context.tr('Point your camera at a KHQR code'),
+                context.tr('Point your camera at a QR code'),
                 textAlign: TextAlign.center,
                 style: const TextStyle(color: Colors.white, fontSize: 18),
               ),

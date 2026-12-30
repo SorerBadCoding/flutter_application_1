@@ -32,9 +32,9 @@ Future<void> openService(BuildContext context, ServiceItem item) async {
         title: 'Payments',
         groups: {...billerGroups, 'Government': governmentBillers},
       ),
-    'ABA Scan' => const ScanScreen(),
+    'Scan QR' => const ScanScreen(),
     'Favorites' => const FavoritesScreen(),
-    'ABA Merchants' => const MerchantsScreen(),
+    'Merchants' => const MerchantsScreen(),
     'Mini apps' => const MiniAppsScreen(),
     'Cash to ATM' => const CashToAtmScreen(),
     'Government' => const BillerListScreen(

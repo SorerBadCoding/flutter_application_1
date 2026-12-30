@@ -88,7 +88,7 @@ class _TransferScreenState extends State<TransferScreen> {
       amount: amount,
       title: 'Transfer to',
       counterparty: to,
-      subtitle: note.isEmpty ? 'ABA transfer' : note,
+      subtitle: note.isEmpty ? 'Bank transfer' : note,
       icon: Icons.swap_horiz,
     );
   }

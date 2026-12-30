@@ -66,10 +66,10 @@ const Map<String, String> khmerMore = {
   'Restaurant': 'ភោជនីយដ្ឋាន',
   'Fuel': 'ប្រេងឥន្ធនៈ',
   'Health': 'សុខភាព',
-  '10% off with ABA': 'បញ្ចុះ 10% ជាមួយ ABA',
+  '10% off with Scan QR': 'បញ្ចុះ 10% ជាមួយ ស្កេន QR',
   '5% cashback': 'ប្រាក់ត្រឡប់មកវិញ 5%',
   '\$1 off': 'បញ្ចុះ \$1',
-  'Point your camera at a KHQR code': 'សូមតម្រង់កាមេរ៉ាទៅកូដ KHQR',
+  'Point your camera at a QR code': 'សូមតម្រង់កាមេរ៉ាទៅកូដ QR',
   'Camera is simulated in this demo':
       'កាមេរ៉ាត្រូវបានក្លែងធ្វើក្នុងកំណែសាកល្បងនេះ',
   'Simulate scan': 'ក្លែងធ្វើការស្កេន',
@@ -86,8 +86,8 @@ const Map<String, String> khmerMore = {
   'Electricity': 'អគ្គិសនី',
 
   // ---- Cash to ATM
-  'Withdraw cash at any ABA ATM without a card':
-      'ដកប្រាក់ពី ATM របស់ ABA ដោយមិនប្រើកាត',
+  'Withdraw cash at any partner ATM without a card':
+      'ដកប្រាក់ពី ATM ដៃគូ ដោយមិនប្រើកាត',
   'Confirm withdrawal': 'បញ្ជាក់ការដកប្រាក់',
   'Get cash code': 'ទទួលលេខកូដដកប្រាក់',
   'Cash code': 'លេខកូដដកប្រាក់',
@@ -120,8 +120,8 @@ const Map<String, String> khmerMore = {
   'Arrived at Siem Reap branch': 'បានមកដល់សាខាសៀមរាប',
   'Ready for pickup': 'រួចរាល់សម្រាប់មកយក',
   'Open service': 'បើកសេវា',
-  "In the real app, this opens the partner's service inside ABA.":
-      'នៅក្នុងកម្មវិធីពិត វានឹងបើកសេវារបស់ដៃគូនៅក្នុង ABA។',
+  "In the real app, this opens the partner's service inside the bank app.":
+      'នៅក្នុងកម្មវិធីពិត វានឹងបើកសេវារបស់ដៃគូនៅក្នុងកម្មវិធីធនាគារ។',
 
   // ---- Loans
   'Loan calculator': 'គណនាកម្ចី',

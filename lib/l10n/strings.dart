@@ -103,10 +103,10 @@ const Map<String, String> _khmer = {
   'Accounts': 'គណនី',
   'Cards': 'កាត',
   'Payments': 'ទូទាត់',
-  'ABA Scan': 'ABA ស្កេន',
+  'Scan QR': 'ស្កេន QR',
   'Favorites': 'គំរូទូទាត់ប្រចាំ',
   'Transfers': 'ផ្ទេរប្រាក់',
-  'ABA Merchants': 'អាជីវករ ABA',
+  'Merchants': 'អាជីវករ',
   'Cash to ATM': 'ផ្ញើប្រាក់ទៅ ATM',
   'Government': 'ស្ថាប័នរដ្ឋាភិបាល',
   'Auto payments': 'ទូទាត់ស្វ័យប្រវត្តិ',
@@ -123,7 +123,7 @@ const Map<String, String> _khmer = {
   // ---- Promos, mini apps, discover
   'Buy travel insurance online': 'ទិញធានារ៉ាប់រងការធ្វើដំណើរតាមអនឡាញ',
   'Get a \$5 gift voucher': 'ថែមជូនបណ្ណទិញទំនិញ \$5',
-  'Pay with ABA Scan': 'ទូទាត់ជាមួយ ABA ស្កេន',
+  'Pay with Scan QR': 'ទូទាត់ជាមួយ ស្កេន QR',
   'Up to 5% cashback': 'ប្រាក់ត្រឡប់មកវិញរហូតដល់ 5%',
   'New Visa Platinum card': 'កាត Visa Platinum ថ្មី',
   'No annual fee': 'គ្មានថ្លៃប្រចាំឆ្នាំ',
@@ -154,9 +154,9 @@ const Map<String, String> _khmer = {
       'VISA *1234 មិនមានទឹកប្រាក់គ្រប់គ្រាន់សម្រាប់ការទូទាត់ 2.74 USD '
           'នៅហាងអនឡាញ។ សូមពិនិត្យ និងព្យាយាមម្តងទៀត។',
   'Year-end promotion': 'ប្រូម៉ូសិនចុងឆ្នាំ',
-  'Get up to 5% cashback when you pay with ABA Scan '
+  'Get up to 5% cashback when you pay with Scan QR '
           'until 31 December.':
-      'ទទួលបានប្រាក់ត្រឡប់មកវិញរហូតដល់ 5% នៅពេលទូទាត់ជាមួយ ABA ស្កេន '
+      'ទទួលបានប្រាក់ត្រឡប់មកវិញរហូតដល់ 5% នៅពេលទូទាត់ជាមួយ ស្កេន QR '
           'រហូតដល់ថ្ងៃទី 31 ខែធ្នូ។',
   'Holiday schedule': 'កាលវិភាគថ្ងៃឈប់សម្រាក',
   'Branches will be closed on 1 January. '
@@ -173,7 +173,7 @@ const Map<String, String> _khmer = {
   'Lunch money': 'លុយបាយថ្ងៃត្រង់',
   'Electricity Bill': 'វិក្កយបត្រអគ្គិសនី',
   'EDC payment': 'ទូទាត់ EDC',
-  'ABA transfer': 'ការផ្ទេរប្រាក់ ABA',
+  'Bank transfer': 'ការផ្ទេរប្រាក់តាមធនាគារ',
 
   // ---- Transfer
   'Transfer': 'ផ្ទេរប្រាក់',

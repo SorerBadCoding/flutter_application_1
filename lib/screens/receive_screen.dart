@@ -12,7 +12,7 @@ Future<void> openReceive(BuildContext context) async {
   );
 }
 
-/// Shows a KHQR-style card that others can scan to send you money.
+/// Shows a QR card that others can scan to send you money.
 class ReceiveScreen extends StatefulWidget {
   const ReceiveScreen({super.key});
 
@@ -66,10 +66,10 @@ class _ReceiveScreenState extends State<ReceiveScreen> {
                 children: [
                   Container(
                     height: 56,
-                    color: AppColors.red,
+                    color: AppColors.tealDark,
                     alignment: Alignment.center,
                     child: const Text(
-                      'KHQR',
+                      'MY QR',
                       style: TextStyle(
                         color: Colors.white,
                         fontSize: 22,

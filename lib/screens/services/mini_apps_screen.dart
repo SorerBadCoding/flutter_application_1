@@ -148,7 +148,7 @@ class _MiniAppScreenState extends State<MiniAppScreen> {
                 builder: (dialogContext) => AlertDialog(
                   title: Text(context.tr(app.label)),
                   content: Text(context.tr(
-                      'In the real app, this opens the partner\'s service inside ABA.')),
+                      'In the real app, this opens the partner\'s service inside the bank app.')),
                   actions: [
                     TextButton(
                       onPressed: () => Navigator.of(dialogContext).pop(),

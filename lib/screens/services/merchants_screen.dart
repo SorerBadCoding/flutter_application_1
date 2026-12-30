@@ -13,7 +13,7 @@ class MerchantsScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Text(context.tr('ABA Merchants'))),
+      appBar: AppBar(title: Text(context.tr('Merchants'))),
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [

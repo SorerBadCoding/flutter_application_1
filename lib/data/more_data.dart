@@ -80,7 +80,7 @@ class Merchant {
 
 const merchants = [
   Merchant('Bean Coffee', 'Cafe', Icons.local_cafe, Color(0xFF6D4C41),
-      deal: '10% off with ABA'),
+      deal: '10% off with Scan QR'),
   Merchant('Fresh Mart', 'Supermarket', Icons.shopping_cart, Color(0xFFE53935)),
   Merchant('City Mall', 'Shopping', Icons.store, Color(0xFF1E88E5),
       deal: '5% cashback'),

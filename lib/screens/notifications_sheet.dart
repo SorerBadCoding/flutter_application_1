@@ -6,7 +6,7 @@ import '../theme.dart';
 import 'history_screen.dart';
 import 'transaction_detail_screen.dart';
 
-/// Opens the "ABA' Notifications" bottom sheet.
+/// Opens the Notifications bottom sheet.
 void showNotificationsSheet(BuildContext context, {int initialTab = 0}) {
   final palette = AbaPalette.of(context);
   showModalBottomSheet<void>(
@@ -94,7 +94,7 @@ class _NotificationsSheetState extends State<NotificationsSheet> {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          // Title: ABA' Notifications
+          // Title: Notifications
           Padding(
             padding: const EdgeInsets.fromLTRB(24, 0, 24, 20),
             child: Text.rich(
@@ -105,11 +105,7 @@ class _NotificationsSheetState extends State<NotificationsSheet> {
                   fontWeight: FontWeight.bold,
                 ),
                 children: [
-                  const TextSpan(
-                      text: 'ABA', style: TextStyle(letterSpacing: 3)),
-                  const TextSpan(
-                      text: "'", style: TextStyle(color: AppColors.red)),
-                  TextSpan(text: '  ${context.tr('Notifications')}'),
+                  TextSpan(text: context.tr('Notifications')),
                 ],
               ),
             ),

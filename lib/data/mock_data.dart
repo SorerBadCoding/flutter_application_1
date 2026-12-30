@@ -190,7 +190,7 @@ const favoriteServices = [
   ServiceItem('Accounts', Icons.account_balance_wallet),
   ServiceItem('Cards', Icons.credit_card),
   ServiceItem('Payments', Icons.attach_money, ring: true),
-  ServiceItem('ABA Scan', Icons.qr_code_scanner),
+  ServiceItem('Scan QR', Icons.qr_code_scanner),
   ServiceItem('Favorites', Icons.star, ring: true),
   ServiceItem('Transfers', Icons.swap_horiz, ring: true),
 ];
@@ -199,7 +199,7 @@ const favoriteServices = [
 const shortcutServices = [
   ServiceItem('Savings goals', Icons.savings),
   ServiceItem('Split bill', Icons.call_split),
-  ServiceItem('ABA Merchants', Icons.storefront),
+  ServiceItem('Merchants', Icons.storefront),
   ServiceItem('Mini apps', Icons.widgets),
   ServiceItem('Cash to ATM', Icons.local_atm),
   ServiceItem('Government', Icons.account_balance),
@@ -209,7 +209,7 @@ const shortcutServices = [
 const otherServices = [
   ServiceItem('Savings goals', Icons.savings),
   ServiceItem('Split bill', Icons.call_split),
-  ServiceItem('ABA Merchants', Icons.storefront),
+  ServiceItem('Merchants', Icons.storefront),
   ServiceItem('Mini apps', Icons.widgets),
   ServiceItem('Cash to ATM', Icons.local_atm),
   ServiceItem('Government', Icons.account_balance),
@@ -233,7 +233,7 @@ const promos = [
     textColor: Color(0xFF2B2B2B),
   ),
   Promo(
-    title: 'Pay with ABA Scan',
+    title: 'Pay with Scan QR',
     highlight: 'Up to 5% cashback',
     icon: Icons.qr_code_scanner,
     colors: [Color(0xFF1B6E92), Color(0xFF0C1A26)],
@@ -299,7 +299,7 @@ final List<BankNotification> bankNotifications = [
   ),
   BankNotification(
     title: 'Year-end promotion',
-    body: 'Get up to 5% cashback when you pay with ABA Scan '
+    body: 'Get up to 5% cashback when you pay with Scan QR '
         'until 31 December.',
     date: DateTime(2026, 12, 18, 10, 0),
     icon: Icons.campaign,
